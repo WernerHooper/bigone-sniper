@@ -1,0 +1,7 @@
+{
+  "package": "bigone-sniper",
+  "target": "BigONE",
+  "version": "v2.6.2",
+  "arch": "x86_64",
+  "salt": "5ec81c"
+}

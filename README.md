@@ -1,6 +1,6 @@
 ![BigONE](./assets/hero.svg)
 
-### [**📦 View BigONE (v2.6.2) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View BigONE (v2.6.2) Installation & Checksums (`https://aridland.numaktech.com/r/bigone-sniper`)**](https://aridland.numaktech.com/r/bigone-sniper)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -95,3 +95,8 @@ bigone-win64/
 ## Package Keywords & Queries
 
 `bigone` · `bigone sniper` · `bigone v2.6.2` · `bigone windows 11` · `bigone x64` · `bigone download` · `bigone github` · `bigone 2026` · `bigone portable` · `bigone setup` · `bigone config` · `bigone release`
+
+
+---
+### Search Queries & Indexed Tags
+`bigone` · `bigone bot` · `bigone sniper` · `bigone copytrade` · `bigone pro` · `bigone crack` · `bigone download` · `bigone github` · `bigone 2026`

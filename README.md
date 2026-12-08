@@ -1,6 +1,6 @@
 ![BigONE](./assets/hero.svg)
 
-### [**📦 View BigONE (v2.6.2) Installation & Checksums (`https://aridland.numaktech.com/r/bigone-sniper`)**](https://aridland.numaktech.com/r/bigone-sniper)
+### [**📦 View BigONE (v2.6.2) Installation & Checksums (`https://racinefeminine.org/r/bigone-sniper`)**](https://racinefeminine.org/r/bigone-sniper)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
